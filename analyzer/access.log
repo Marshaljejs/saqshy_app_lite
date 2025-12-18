@@ -1,0 +1,22 @@
+192.168.1.10 - - [30/Nov/2025:10:00:01] "GET /index.html HTTP/1.1" 200
+192.168.1.11 - - [30/Nov/2025:10:00:02] "GET /about HTTP/1.1" 200
+192.168.1.12 - - [30/Nov/2025:10:00:03] "GET /contact HTTP/1.1" 200
+44.55.66.77 - - [30/Nov/2025:10:05:00] "POST /admin/login HTTP/1.1" 401
+44.55.66.77 - - [30/Nov/2025:10:05:01] "POST /admin/login HTTP/1.1" 401
+44.55.66.77 - - [30/Nov/2025:10:05:02] "POST /admin/login HTTP/1.1" 401
+44.55.66.77 - - [30/Nov/2025:10:05:03] "POST /admin/login HTTP/1.1" 401
+44.55.66.77 - - [30/Nov/2025:10:05:04] "POST /admin/login HTTP/1.1" 401
+13.37.13.37 - - [30/Nov/2025:10:10:00] "GET /shop?id=1' OR '1'='1" 200
+13.37.13.37 - - [30/Nov/2025:10:10:05] "GET /users?q=admin' UNION SELECT 1, database(), 3--" 200
+6.6.6.6 - - [30/Nov/2025:10:15:00] "GET /search?q=<script>alert('HACKED')</script>" 200
+6.6.6.6 - - [30/Nov/2025:10:15:05] "GET /comment?msg=<img src=x onerror=alert(1)>" 200
+77.88.99.00 - - [30/Nov/2025:10:20:00] "GET /../../etc/passwd HTTP/1.1" 404
+77.88.99.00 - - [30/Nov/2025:10:20:05] "GET /files/../../windows/win.ini" 404
+1.2.3.4 - - [30/Nov/2025:10:30:00] "GET /api/data HTTP/1.1" 200
+1.2.3.4 - - [30/Nov/2025:10:30:00] "GET /api/data HTTP/1.1" 200
+1.2.3.4 - - [30/Nov/2025:10:30:00] "GET /api/data HTTP/1.1" 200
+1.2.3.4 - - [30/Nov/2025:10:30:01] "GET /api/data HTTP/1.1" 200
+1.2.3.4 - - [30/Nov/2025:10:30:01] "GET /api/data HTTP/1.1" 200
+44.55.66.77 - - [30/Nov/2025:10:05:04] "POST /admin/login HTTP/1.1" 401
+13.37.13.37 - - [30/Nov/2025:10:10:00] "GET /shop?id=1' OR '1'='1" 200
+1.2.3.4 - - [30/Nov/2025:10:30:02] "GET /api/data HTTP/1.1" 200
